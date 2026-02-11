@@ -1,0 +1,2 @@
+- Make this work with a Docker setup
+- Upgrade the packages to be fit with Ubuntu 22, that means going Node 20+, Electron/Electron Builder etc. to go even higher
