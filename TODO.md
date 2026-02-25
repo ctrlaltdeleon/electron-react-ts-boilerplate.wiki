@@ -1,3 +1,1 @@
-- Remove node_modules
-- Make this work with a Docker setup
-- Upgrade the packages to be fit with Ubuntu 22, that means going Node 20+, Electron/Electron Builder etc. to go even higher
+- For refactor branch, need to package .bin folder in node_modules, probably just best to commit node_modules at this point
